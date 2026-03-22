@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F9F8F4;
+  --color-foreground: #2D3A31;
+  --color-primary: #8C9A84;
+  --color-secondary: #DCCFC2;
+  --color-border: #E6E2DA;
+  --color-accent: #C27B66;
+  --color-card: #F2F0EB;
+  
+  --font-heading: "Dyna Puff", Georgia, serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+  
+  --shadow-soft: 0 4px 6px -1px rgba(45, 58, 49, 0.05);
+  --shadow-medium: 0 10px 15px -3px rgba(45, 58, 49, 0.05);
+  --shadow-large: 0 20px 40px -10px rgba(45, 58, 49, 0.05);
+  --shadow-xl: 0 25px 50px -12px rgba(45, 58, 49, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  line-height: 1.7;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
